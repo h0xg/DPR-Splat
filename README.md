@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1 align="center">DPR-Splat: Depth and Pose Refinement with Sparse-View 3D Gaussian Splatting for Novel View Synthesis</h1>
+<h1 align="center">[IROS 2025]DPR-Splat: Depth and Pose Refinement with Sparse-View 3D Gaussian Splatting for Novel View Synthesis</h1>
 <!--   <h2 align="center">ICML 2024</h2> -->
 Lingxiang Hu*, Zhiheng Li, Xingfei Zhu, Dun Li, Ran Song
 
